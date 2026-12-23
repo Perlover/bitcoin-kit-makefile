@@ -31,8 +31,8 @@ CREDENTIALS_DIR := $(HOME)/credentials
 # This hash will be used when defining the network configuration (as cache ID)
 HASH_NETWORK_CONFIG := $(shell echo `uname  -a` `/sbin/ifconfig | grep 'inet '|sed -r -e 's/[^0-9]+([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+).*/\1/'|grep -vE '^127\.'`|md5sum|awk '{print $$1}')
 
-# commit/tag of LND for installation - the current master branch (the lnd v0.21.8-beta)
-LND_ACTUAL_COMMIT := 59dd7908b33710b511c960d848ecb24c47916c3a
+# commit/tag of LND for installation - the current master branch (the lnd v0.22.0-beta)
+LND_ACTUAL_COMMIT := 116a9f6049b8d537ed6d0cfb04336501b7daf447
 
 # Should be updated in PATH of golang_envs.sh too!
 GOLANG_VER := 1.22.11
